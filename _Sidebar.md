@@ -1,3 +1,1 @@
-Idea
-Usage
-Compilation
+.
