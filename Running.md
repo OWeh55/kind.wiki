@@ -47,12 +47,12 @@ Ignore time period for the given backup set and create new image.
 `-v        --verbose`  
 Be verbose
 
-`-d        --debug`
+`-d        --debug`  
 Be very verbose (for debugging)
 
-`-q        --quiet`
+`-q        --quiet`  
 Be quiet - no messages
 
-`-h        --help`
+`-h        --help`  
 Help !
 
