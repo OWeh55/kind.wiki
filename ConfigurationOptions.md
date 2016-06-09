@@ -63,6 +63,6 @@ first looks for a vaultgroup of this name. For this purpose a configuration opti
 searched and the given list of vaults is then handled. All images created this way have the same
 image time.
 
-Next: (Backup Modes)BackupModes]
+Next: [Backup Modes](BackupModes)
 
 
