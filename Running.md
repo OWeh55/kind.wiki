@@ -24,12 +24,35 @@ Backup given vault.
 `-E --expire`  
 Expire images in given vault.
 
-`-C --listconfig`
+`-C --listconfig`  
 Show the effective configuration for the given vault.
 
-`-I --listimages`
+`-I --listimages`  
 Show the data of available images in given vault.
 
 If none of the above actions is specified, --backup and --expire is assumed.
 `--listconfig` and `--listimages` cannot be combined with other actions.
+
+`-D --dryrun`  
+Dry run, no real backup
+
+`-f --fullimage`  
+Create a full image without links to previous images. This is necessary for the first
+backup of a vault.
+
+`-F <backupset>`  
+`--forcebackup <backupset>`  
+Ignore time period for the given backup set and create new image.
+
+`-v        --verbose`  
+Be verbose
+
+`-d        --debug`
+Be very verbose (for debugging)
+
+`-q        --quiet`
+Be quiet - no messages
+
+`-h        --help`
+Help !
 
