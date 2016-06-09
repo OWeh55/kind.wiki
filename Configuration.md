@@ -11,23 +11,20 @@ the host and path to backup. Settings in the vault config file may overwrite set
 
 The file format is simple. Each line contains one value for one option.
 
-`option=value`
-
+`option=value`  
 Using '=' as delimiter will set the option to this value and overwrite previous values.
 
-`option+=value`
+`option+=value`  
 Using  '+='  as delimiter will add the specified value to the existing values. If subsequent lines specify 
-values for the same option, the key value (option) may be omited in the subsequent lines.
+values for the same option, the key value (option) may be omited in the subsequent lines.  
+`            option=value1`  
+`                 +=value2`  
+`                 +=value3`  
+`                 .`  
+`                 .`  
+`                 .`  
+`                 +=valueN`  
 
-`
-            option=value1  
-                 +=value2  
-                 +=value3  
-                 .  
-                 .  
-                 .  
-                 +=valueN  
-`
 Each value must be provided on its own line.  Any leading and trailing whitespace is discarded for keys  and
 values.  Blank lines and lines starting with '#' are ignored.
 
