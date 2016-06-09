@@ -23,3 +23,16 @@ User name for login on client. This user must be able to read all files to back 
 Path on client from which to back up. If you do not use absolute path names starting with '/', the 
 login directory (home) of the user is the starting point.
 
+`expireFailedImage = time period` (S)  
+Time period an failed image is kept. Time periods can be specified as 
+multiple of sec, min, hour, day, week, month and year
+
+`expireRule = expire-rule` (L)  
+Rules for expiration. See (Expire Rules)[ExpireRules] for more details.
+
+setRule = backup set
+              This defines a backup set, which is another way to describe images and their lifetime.
+
+              See BACKUP SETS for more details.
+
+
