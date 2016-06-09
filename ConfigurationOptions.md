@@ -31,8 +31,7 @@ multiple of sec, min, hour, day, week, month and year
 Rules for expiration. See [Expire Rules](ExpireRules) for more details.
 
 setRule = backup set
-              This defines a backup set, which is another way to describe images and their lifetime.
-
-              See BACKUP SETS for more details.
+Definition of a backup set, which is another way to describe images and their lifetime. 
+See [Backup Set](BackupSets) for more details.
 
 
