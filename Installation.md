@@ -18,5 +18,5 @@ copy the statically linked binary (for x86-64) from directory bin to the server.
 
 To use man as help for kind:
 
-copy man/kind.8 to /usr/share/man/man8
-copy man/kind.conf.5 to /usr/share/man/man5
+- copy man/kind.8 to /usr/share/man/man8
+- copy man/kind.conf.5 to /usr/share/man/man5
