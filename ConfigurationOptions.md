@@ -30,7 +30,7 @@ multiple of sec, min, hour, day, week, month and year
 `expireRule = expire-rule` (L)  
 Rules for expiration. See [Expire Rules](ExpireRules) for more details.
 
-`setRule = backup set` (L)
+`setRule = backup set` (L)  
 Definition of a backup set, which is another way to describe images and their lifetime. 
 See [Backup Set](BackupSets) for more details.
 
