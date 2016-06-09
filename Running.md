@@ -13,9 +13,9 @@ switches to specify actions and control the output.
 ### Configuration
 `-c <filename>`  
 `--masterconfig=<filename>`  
-You may specify the master configuration file here. This is only needed if it is not 
-/etc/kind/master.conf or
-/ffp/etc/kind/master.conf
+You may specify the master configuration file here. This is only needed if it is not  
+`/etc/kind/master.conf` or  
+`/ffp/etc/kind/master.conf`
 
 ### Actions
 -B --
