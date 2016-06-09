@@ -18,4 +18,18 @@ You may specify the master configuration file here. This is only needed if it is
 `/ffp/etc/kind/master.conf`
 
 ### Actions
--B --
+`-B --backup`  
+Backup given vault.
+
+`-E --expire`  
+Expire images in given vault.
+
+`-C --listconfig`
+Show the effective configuration for the given vault.
+
+`-I --listimages`
+Show the data of available images in given vault.
+
+If none of the above actions is specified, --backup and --expire is assumed.
+`--listconfig` and `--listimages` cannot be combined with other actions.
+
