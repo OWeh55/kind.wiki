@@ -10,14 +10,14 @@ kind can also be used manually. This is necessary for initialization of vaults o
 kind must be called with the name of an existing vault or vault group. Optionally you can use
 switches to specify actions and control the output.
 
-### Configuration
+### Configuration switch
 `-c <filename>`  
 `--masterconfig=<filename>`  
 You may specify the master configuration file here. This is only needed if it is not  
 `/etc/kind/master.conf` or  
 `/ffp/etc/kind/master.conf`
 
-### Actions
+### Action switches
 `-B --backup`  
 Backup given vault.
 
@@ -43,6 +43,8 @@ backup of a vault.
 `-F <backupset>`  
 `--forcebackup <backupset>`  
 Ignore time period for the given backup set and create new image.
+
+## Output switches
 
 `-v        --verbose`  
 Be verbose
