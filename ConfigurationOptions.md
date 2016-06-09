@@ -28,7 +28,7 @@ Time period an failed image is kept. Time periods can be specified as
 multiple of sec, min, hour, day, week, month and year
 
 `expireRule = expire-rule` (L)  
-Rules for expiration. See (Expire Rules)[ExpireRules] for more details.
+Rules for expiration. See [Expire Rules](ExpireRules) for more details.
 
 setRule = backup set
               This defines a backup set, which is another way to describe images and their lifetime.
