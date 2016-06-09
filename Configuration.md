@@ -1,4 +1,4 @@
-# Configuration of kind
+# Configuration files
 
 kind reads its configuration files in the order
 - master config file
@@ -28,3 +28,4 @@ values for the same option, the key value (option) may be omited in the subseque
 Each value must be provided on its own line.  Any leading and trailing whitespace is discarded for keys  and
 values.  Blank lines and lines starting with '#' are ignored.
 
+Next: [Kind configuration options](ConfigurationOptions)
