@@ -1,3 +1,3 @@
-[Home](Home)
-[Installation](Installation)
-[Running](Running kind)
+[Home](Home)  
+[Installation](Installation)  
+[Running kind](Running)  
