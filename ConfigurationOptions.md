@@ -34,4 +34,35 @@ Rules for expiration. See [Expire Rules](ExpireRules) for more details.
 Definition of a backup set, which is another way to describe images and their lifetime. 
 See [Backup Set](BackupSets) for more details.
 
+`imageName = name_of_images` (S)  
+Name for the image (subdirectory of vault). The name must not contain the '-' sign. 
+The image name will be complemented by the image time like image-2016-03-09-20. Default value
+is "image".
+
+`longImageName = true` (B)  
+Normally Image time is added to the image name as YEAR-MONTH-DAY-hour. 
+If longImageName is true the values for minute and second are added. This allows to backup
+more often than one time per hour.
+
+`ignorePermissions = true` (B)  
+Ignore file permissions.  If this is set to true file permissions will not be checked or preserved.
+See rsync for more details.
+
+`remoteShell = command` (S)
+Remote shell utility. This can be used to specify the location of ssh and/or to provide additional options 
+like in "remoteShell = ssh -p 2223" to use ssh on an alternative port number.  
+This remote shell command will be used not only as the default rsync transport but also for loading
+user exclude file and find excludes.
+
+`rsyncOption = option` (L)
+Specify additional options for the rsync command. This allows to use rsync features that are not directly supported by kind.
+
+`group_??? = vault` (L)
+Specifies  groups  of vaults. If kind is called with a parameter as vault name like in "kind xyz", it
+first looks for a vaultgroup of this name. For this purpose a configuration option "group_xyz" is
+searched and the given list of vaults is then handled. All images created this way have the same
+image time.
+
+Next: (Backup Modes)BackupModes]
+
 
