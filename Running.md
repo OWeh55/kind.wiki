@@ -11,8 +11,8 @@ kind must be called with the name of an existing vault or vault group. Optionall
 switches to specify actions and control the output.
 
 ### Configuration
--c <filename>  
---masterconfig=<filename>  
+`-c <filename>`  
+`--masterconfig=<filename>`  
 You may specify the master configuration file here. This is only needed if it is not 
 /etc/kind/master.conf or
 /ffp/etc/kind/master.conf
