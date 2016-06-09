@@ -1,7 +1,7 @@
 # Running kind
 For the purpose of backup kind is typically started by cron. You may add something like 
 
-30 20 * * * root /sbin/kind all
+`  30 20 * * * root /sbin/kind all`
 
 to your /etc/crontab. This would backup and expire all vaults of the group all.
 
