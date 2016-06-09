@@ -15,3 +15,5 @@ If the client runs rsync as server it must be configured to allow the backup ser
 
 Windows clients can be backed up using DeltaCopy as rsync server on Windows.
 
+[Installation](Installation)
+
