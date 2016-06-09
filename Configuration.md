@@ -20,13 +20,13 @@ Using  '+='  as delimiter will add the specified value to the existing values. I
 values for the same option, the key value (option) may be omited in the subsequent lines.
 
 `
-            option=value1
-                 +=value2
-                 +=value3
-                 .
-                 .
-                 .
-                 +=valueN
+            option=value1  
+                 +=value2  
+                 +=value3  
+                 .  
+                 .  
+                 .  
+                 +=valueN  
 `
 Each value must be provided on its own line.  Any leading and trailing whitespace is discarded for keys  and
 values.  Blank lines and lines starting with '#' are ignored.
