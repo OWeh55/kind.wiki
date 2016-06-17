@@ -9,7 +9,7 @@ A possible set of rules is (in config file format)
 `expireRule+=* sunday * * 4 week`  
 `expireRule+=* * 16 * 1 year`  
 
-Please note, that a failed backup is not repeated.
+Please note, that a failed backup is not repeated.  
 See also:[Expire Rules](ExpireRules)
 
 ### Backup sets
@@ -23,5 +23,5 @@ It is possible to define backup sets, which describe, how often a snapshot is cr
 `# "monthly" makes snapshots with an offset of 1 month and keeps these for 1 year`  
 
 Please note, that the snapshots are not done on an fixed time and date, but with given offset. kind may be started
-often, but it creates a snapshot, if necesarry. A failed backup will be tried again the next run of kind.
+often, but it creates a snapshot, if necesarry. A failed backup will be tried again the next run of kind.  
 See also: [Backup Sets](BackupSets)
