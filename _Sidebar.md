@@ -2,5 +2,5 @@
 [Installation](Installation)  
 [Running kind](Running)  
 [Configuration](Configuration)  
-[Kind configuration options](ConfigurationOptions)
-[Backup Modes](BackupModes)
+[Kind configuration options](ConfigurationOptions)  
+[Backup Modes](BackupModes)  
