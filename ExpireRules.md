@@ -10,7 +10,7 @@ defined in expire rules and if the image time matches, the rule is applied givin
 a lifetime of the image.
 
 Values for the image time pattern are hour, day of week, day of month and month. 
-Each of these may be a single value, a range or a '\*', where '*' means "any value".
+Each of these may be a single value, a range or a '\*', where '\*' means "any value".
 Values for weekday or month  may  be  given  as word  like  "monday"  or  "july".
 Ranges are given as 2-7, possibly extended by an offset like /2. 
 `2-15/3` means values 2, 5, 8, 11, 14. Time periods for expiring may be given in 
