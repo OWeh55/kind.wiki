@@ -10,7 +10,7 @@ A possible set of rules is (in config file format)
 `expireRule+=* * 16 * 1 year`  
 
 Please note, that a failed backup is not repeated.  
-See also:[Expire Rules](ExpireRules)
+See also: [Expire Rules](ExpireRules)
 
 ### Backup sets
 It is possible to define backup sets, which describe, how often a snapshot is created, and how long this snapshot is retained. A possible set of backup sets is (in config file format)
