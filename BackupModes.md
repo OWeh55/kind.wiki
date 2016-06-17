@@ -4,8 +4,8 @@ Kind has two methods to organize the backups. These methods control when to back
 Every time kind is started (by cron or others) it creates a new snapshot of the client path. The time the snapshot is retained depends on the time of backup. E. g. the daily backup may expire after one week, the backup on sunday is retained one month and the backup on the 16th every month is kept one year. 
 A possible set of rules is (in config file format)
 
-`# hour day_of_week day_of_month month time_period`
-`expireRule =* * * * 1 week`
+`# hour day_of_week day_of_month month time_period
+expireRule =* * * * 1 week`
 `expireRule+=* sunday * * 4 week`
 `expireRule+=* * 16 * 1 year`
 
