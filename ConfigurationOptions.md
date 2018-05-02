@@ -6,9 +6,7 @@ Each option is marked here with one of (B) for Boolean, (S) single value, (L) li
 
 `bank = path` (L)  
 Specify paths to directory containing vaults. This must be specified in the master config file.  
-A bank is a directory on the backup server containing one or more vaults. kind supports multiple banks so that file system mount-points can be managed more effectively. When moving vault directories between different banks, no further action is required.
-When a vault is specified the banks will be searched in list order until the vault is found. This
-way vaults can be moved between banks or added without having to update a master configuration.
+A bank is a directory on the backup server containing one or more vaults. kind supports multiple banks so that file system mount-points can be managed more effectively. When moving vault directories between different banks, no further action is required. When kind looks for a vault the banks will be searched in list order until the vault is found.
 
 `host = hostname` (S)  
 Host to back up from using ssh. This is typically vault specific.
@@ -17,17 +15,17 @@ Host to back up from using ssh. This is typically vault specific.
 Host running rsync as server to backup from. This is typically vault specific.
 
 `user = username` (S)  
-User name for login on client. This user must be able to read all files to back up.
+User name for login on client (backup user). This user must be able to read all files to back up.
 
 `path = path` (S)
 Path on client from which to back up. If you do not use absolute path names starting with '/', the 
-login directory (home) of the user is the starting point.
+login directory (home) of the backup user is the starting point.
 
 `expireFailedImage = time period` (S)  
-Time period an failed image is kept. Time periods can be specified as 
+Time period a failed image is kept. Time periods can be specified as 
 multiple of sec, min, hour, day, week, month and year
 
-`expireRule = expire-rule` (L)  
+`expireRule = expire-rule` (L)
 Rules for expiration. See [Expire Rules](ExpireRules) for more details.
 
 `setRule = backup set` (L)  
@@ -35,14 +33,14 @@ Definition of a backup set, which is another way to describe images and their li
 See [Backup Set](BackupSets) for more details.
 
 `imageName = name_of_images` (S)  
-Name for the image (subdirectory of vault). The name must not contain the '-' sign. 
-The image name will be complemented by the image time like image-2016-03-09-20. Default value
-is "image".
+Name for the image. Images are created as subdirectory of the vault directory.
+The name must not contain the '-' sign. The image name will be complemented 
+by the image time like image-2016-03-09-20. Default value is "image".
 
 `longImageName = true` (B)  
 Normally Image time is added to the image name as YEAR-MONTH-DAY-hour. 
-If longImageName is true the values for minute and second are added. This allows to backup
-more often than one time per hour.
+If longImageName is true the values for minute and second are added. This allows more than one backup
+per hour.
 
 `ignorePermissions = true` (B)  
 Ignore file permissions.  If this is set to true file permissions will not be checked or preserved.
