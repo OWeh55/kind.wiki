@@ -1,7 +1,7 @@
 Kind has two methods to organize the backups. These methods control when to backup a new snapshot and how long to keep the snapshots. 
 
 ### Directly cron based backup:
-Every time kind is started (by cron or others) it creates a new snapshot of the client path. The time the snapshot is retained depends on the time of backup. E. g. the daily backup may expire after one week, the backup on sunday is retained one month and the backup on the 16th every month is kept one year. 
+Every time kind is started (by cron or others) it creates a new snapshot of the client path. The time the snapshot is kept depends on the time of backup. E. g. the daily backup may expire after one week, the backup on sunday is kept one month and the backup on the 16th every month is kept one year. 
 A possible set of rules is (in config file format)
 
 `# hour day_of_week day_of_month month time_period`  
@@ -23,5 +23,5 @@ It is possible to define backup sets, which describe, how often a snapshot is cr
 `# "monthly" makes snapshots with an offset of 1 month and keeps these for 1 year`  
 
 Please note, that the snapshots are not done on an fixed time and date, but with given offset. kind may be started
-often, but it creates a snapshot, if necesarry. A failed backup will be tried again the next run of kind.  
+often, but it creates a snapshot, if necessary. A failed backup will be tried again the next run of kind.  
 See also: [Backup Sets](BackupSets)
