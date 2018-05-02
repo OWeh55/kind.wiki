@@ -1,7 +1,7 @@
 # Kind Configuration Options
 
-Boolean  values  need  to  specified as true or false .  Specifying an boolean option with an empty value is
-also interpreted as true.  
+Boolean values must be specified as true or false.  Specifying an Boolean option with an empty value is
+also interpreted as true.
 Each option is marked here with one of (B) for Boolean, (S) single value, (L) list.
 
 `bank = path` (L)  
