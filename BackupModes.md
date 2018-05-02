@@ -1,4 +1,4 @@
-Kind has two methods to organize the backups. These methods control when to backup a new snapshot and how long to retire the snapshots. 
+Kind has two methods to organize the backups. These methods control when to backup a new snapshot and how long to keep the snapshots. 
 
 ### Directly cron based backup:
 Every time kind is started (by cron or others) it creates a new snapshot of the client path. The time the snapshot is retained depends on the time of backup. E. g. the daily backup may expire after one week, the backup on sunday is retained one month and the backup on the 16th every month is kept one year. 
