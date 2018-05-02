@@ -6,7 +6,7 @@ Each option is marked here with one of (B) for Boolean, (S) single value, (L) li
 
 `bank = path` (L)  
 Specify paths to directory containing vaults. This must be specified in the master config file.  
-A bank is a directory on the backup server containing one or more vaults. kind supports multiple banks so that file system mount-points can be managed more effectively.
+A bank is a directory on the backup server containing one or more vaults. kind supports multiple banks so that file system mount-points can be managed more effectively. When moving vault directories between different banks, no further action is required.
 When a vault is specified the banks will be searched in list order until the vault is found. This
 way vaults can be moved between banks or added without having to update a master configuration.
 
