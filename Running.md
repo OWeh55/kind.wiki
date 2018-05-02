@@ -19,7 +19,7 @@ You may specify the master configuration file here. This is only needed if it is
 
 ### Action switches
 `-B --backup`  
-Backup given vault.
+Create new backup image in given vault.
 
 `-E --expire`  
 Expire images in given vault.
@@ -42,7 +42,8 @@ backup of a vault.
 
 `-F <backupset>`  
 `--forcebackup <backupset>`  
-Ignore time period for the given backup set and create new image.
+Ignore time period for the given backup set and create new image. Nevertheless this is an incremental backup
+which requires an existing previous image.
 
 ## Output switches
 
