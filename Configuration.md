@@ -6,7 +6,7 @@ kind reads its configuration files in the order
 
 The master config file is `/etc/kind/master.conf` of `/etc/kind.con` if not specified by the [command line switch](Running) `--masterconfig`. It contains configurations for all vaults on the server, at least the path to the bank[s],
 where the vaults are stored.
-The vault config file is `<bank>/<vault>/kind/vault.conf`. It specifies the vault specific settings, most important
+The vault config file is `<bank>/<vault>/kind/vault.conf` or `<bank>/<vault>/vault.conf`. It specifies the vault specific settings, most important
 the host and path to backup. Settings in the vault config file may overwrite settings of the master config file.
 
 The file format is simple. Each line contains one value for one option.
