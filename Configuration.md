@@ -15,8 +15,9 @@ The file format is simple. Each line contains one value for one option.
 Using '=' as delimiter will set the option to this value and overwrite previous values.
 
 `option+=value`  
-Using  '+='  as delimiter will add the specified value to the existing values. This is useful for
-option containing a list. If additional values for the same key are required, the key value can be omitted in the subsequent lines.  
+Using  '+='  as delimiter will add the specified value to the existing values creating a list.
+
+If additional values for the same key are required, the key value can be omitted in the subsequent lines.  
 `            option=value1`  
 `                 +=value2`  
 `                 +=value3`  
