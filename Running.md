@@ -3,7 +3,10 @@ For the purpose of backup kind is typically started by cron. You may add somethi
 
 `  30 20 * * * root /sbin/kind all`
 
-to your /etc/crontab. This would backup and expire all vaults of the group all.
+to your /etc/crontab. This would backup and expire all vaults of the group all daily. If you use
+backup sets you will typically run kind more often, e.g.
+
+`  30 */2 * * * root /sbin/kind all`
 
 kind can also be used manually. This is necessary for initialization of vaults or maintenance.
 
@@ -15,7 +18,7 @@ switches to specify actions and control the output.
 `--masterconfig=<filename>`  
 You may specify the master configuration file here. This is only needed if it is not  
 `/etc/kind/master.conf` or  
-`/ffp/etc/kind/master.conf`
+`/etc/kind.conf`
 
 ### Action switches
 `-B --backup`  
